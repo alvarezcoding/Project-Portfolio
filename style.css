@@ -169,6 +169,12 @@ body {
     transform: scale(0.8);
     transition: 0.2s;
     pointer-events: none;
+    max-width: 250px;
+    width: max-content;
+    height: auto;
+    white-space: normal;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
 }
 article:hover .speech-bubble{
     opacity: 1;
@@ -191,8 +197,6 @@ article:hover .speech-bubble{
     top: 20px;
     right: auto;
     left: calc(100% + 15px);
-    width: max-content;
-    white-space: nowrap;
 }
 .bubble-right::after{
     bottom: auto;
@@ -206,8 +210,6 @@ article:hover .speech-bubble{
     top: 20px;
     left: auto;
     right: calc(100% + 15px);
-    width: max-content;
-    white-space: nowrap;
 }
 .bubble-left::after{
     bottom: auto;
@@ -215,6 +217,11 @@ article:hover .speech-bubble{
     top: 20px;
     right: -10px;
     transform: rotate(-45deg);
+}
+
+html, body {
+    overflow-x: hidden;
+
 }
 
 
